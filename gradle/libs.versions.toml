@@ -6,7 +6,7 @@ lombok = "1.18.48"
 jackson3 = "3.3.0"
 javaparser = "3.28.2"
 # The version JavaParser brings; declared because the code uses it too.
-guava = "33.6.0-jre"
+guava = "33.8.0-jre"
 json-schema-validator = "3.0.9"
 spotbugs = "4.10.5"
 
